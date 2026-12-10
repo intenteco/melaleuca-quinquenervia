@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "melaleuca-quinquenervia",
+  "domain": "biosphere",
+  "work_packet": "TW-26",
+  "entity_iri": "https://ecopunk.org/entity/taxa/melaleuca-quinquenervia",
+  "entry_source": "source/melaleuca-quinquenervia.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

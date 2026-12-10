@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/melaleuca-quinquenervia> a eco:FloraSpecimen ;
+    dct:title "Melaleuca quinquenervia (Broad-leaved paperbark)" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/melaleuca-quinquenervia#taxon> .
