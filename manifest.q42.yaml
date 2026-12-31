@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/melaleuca-quinquenervia"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/melaleuca-quinquenervia"
 "@type": "HypermediaAssetManifest"
 name: "melaleuca-quinquenervia"
 slug: "melaleuca-quinquenervia"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:c7b4db54c68aca172404c7671d490a2bd9d727ab0cc847a6cd616f608ea274b1"
   pre_upgrade_sha256: "c7b4db54c68aca172404c7671d490a2bd9d727ab0cc847a6cd616f608ea274b1"
+
+spatial_boundaries:
+  aabb_min_m: [-6.5843, 0.0, -6.0734]
+  aabb_max_m: [6.5633, 19.6552, 6.6338]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

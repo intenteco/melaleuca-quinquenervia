@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/melaleuca-quinquenervia",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/melaleuca-quinquenervia",
   "slug": "melaleuca-quinquenervia",
   "title": "Melaleuca quinquenervia (Broad-leaved paperbark)",
   "source_repo": "eco-intent",

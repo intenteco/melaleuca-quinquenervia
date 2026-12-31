@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 4103232,
-    "path": "\\\\?\\C:\\github\\eco-intent\\melaleuca-quinquenervia\\dist\\melaleuca-quinquenervia.10d",
+    "path": "\\/?/<workspace>/eco-intent/melaleuca-quinquenervia/dist/melaleuca-quinquenervia.10d",
     "sha256": "9d87580219a856df70a716581f74f1cf902084ee6e89b27a0f331e4f1098322f"
   },
   "textures": {
