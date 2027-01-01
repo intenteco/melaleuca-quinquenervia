@@ -2,24 +2,24 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      6.559001922607422,
-      19.655229568481445,
-      6.6263861656188965
+      6.56298303604126,
+      19.676876068115234,
+      6.6337714195251465
     ],
     "bounds_min": [
-      -6.579569339752197,
-      0.0,
-      -6.181277751922607
+      -6.584228515625,
+      -0.000031390289223054424,
+      -6.188835144042969
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 37.9419059753418,
+    "camera_distance": 37.98026657104492,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      -0.010283708572387695,
-      9.827614784240723,
-      0.22255420684814453
+      -0.010622739791870117,
+      9.838422775268555,
+      0.22246813774108887
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 64,
     "lighting": {
@@ -44,80 +44,80 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 37.9419059753418,
+    "requested_camera_distance": 37.98026657104492,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 212696,
-    "vertex_count": 107829,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 8986,
+    "vertex_count": 5974,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 4103232,
-    "path": "\\/?/<workspace>/eco-intent/melaleuca-quinquenervia/dist/melaleuca-quinquenervia.10d",
-    "sha256": "9d87580219a856df70a716581f74f1cf902084ee6e89b27a0f331e4f1098322f"
+    "bytes": 1452288,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\melaleuca-quinquenervia\\subd_production16\\export\\melaleuca-quinquenervia-pbr.10d",
+    "sha256": "d4c05c072ea1b55842f3a1d79c907b20f27db09924e22d8f34fc2eaa48fc873b"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 210898,
-      "camera_distance_applied": 37.9419059753418,
-      "camera_distance_requested": 37.9419059753418,
+      "bytes": 4843267,
+      "camera_distance_applied": 37.98026657104492,
+      "camera_distance_requested": 37.98026657104492,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        -0.010283708572387695,
-        9.827614784240723,
-        0.22255420684814453
+        -0.010622739791870117,
+        9.838422775268555,
+        0.22246813774108887
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "87edd6cb372e5f97d92a00343b339953c15b4c4feaf9d29017c3a58937b68db8",
+      "sha256": "6eeeb387b8aeb6ee67a5c3cce24ffe34538669388968fcaf5ea911f44963c8f3",
       "width": 2048
     },
     {
-      "bytes": 198060,
-      "camera_distance_applied": 37.9419059753418,
-      "camera_distance_requested": 37.9419059753418,
+      "bytes": 4825328,
+      "camera_distance_applied": 37.98026657104492,
+      "camera_distance_requested": 37.98026657104492,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        -0.010283708572387695,
-        9.827614784240723,
-        0.22255420684814453
+        -0.010622739791870117,
+        9.838422775268555,
+        0.22246813774108887
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "f43d786ba4c06d26308d5e2d0d7e2e9084b833def4c578f55ec9b1369008304f",
+      "sha256": "32a18ac5e0f803067fa25aad9eb28746b34237bde104b0f55c85bae98318d583",
       "width": 2048
     },
     {
-      "bytes": 220303,
-      "camera_distance_applied": 37.9419059753418,
-      "camera_distance_requested": 37.9419059753418,
+      "bytes": 4832689,
+      "camera_distance_applied": 37.98026657104492,
+      "camera_distance_requested": 37.98026657104492,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        -0.010283708572387695,
-        9.827614784240723,
-        0.22255420684814453
+        -0.010622739791870117,
+        9.838422775268555,
+        0.22246813774108887
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "be383b23116a4d4700de288848d0a1b2dee556b7ff369aee74a1dfe57e66eff3",
+      "sha256": "fe1c15fcc6f2dc3d6ec06e3b6f949b5dadd1bc8fbb20deef4545c82c780e5d7b",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-26",
-  "slug": "melaleuca-quinquenervia",
-  "inspected_by_generator": false
+  ]
 }
