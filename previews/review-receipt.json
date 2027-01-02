@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 37.98026657104492,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 1452288,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\melaleuca-quinquenervia\\subd_production16\\export\\melaleuca-quinquenervia-pbr.10d",
-    "sha256": "d4c05c072ea1b55842f3a1d79c907b20f27db09924e22d8f34fc2eaa48fc873b"
+    "bytes": 1456064,
+    "path": "\\\\?\\C:\\github\\eco-intent\\melaleuca-quinquenervia\\dist\\melaleuca-quinquenervia-pbr.10d",
+    "sha256": "1bde1b1528ddcd5a55607672271ef90e418aff06e9837dbb4f6a39384978d15b"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/melaleuca-quinquenervia-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\melaleuca-quinquenervia\\dist\\melaleuca-quinquenervia.hmc",
+    "hmc_sha256": "952ca02ade517a7d80040d0df1ca53c60594bdef761ed260b1dc3fb6e0236b0b",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4843267,
+      "bytes": 696260,
       "camera_distance_applied": 37.98026657104492,
       "camera_distance_requested": 37.98026657104492,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "6eeeb387b8aeb6ee67a5c3cce24ffe34538669388968fcaf5ea911f44963c8f3",
-      "width": 2048
+      "height": 768,
+      "sha256": "b3e971798bae4f8b1034be2d130fd335b6ab950ecd5949b9c39c1f8222cabce7",
+      "width": 768
     },
     {
-      "bytes": 4825328,
+      "bytes": 691754,
       "camera_distance_applied": 37.98026657104492,
       "camera_distance_requested": 37.98026657104492,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "32a18ac5e0f803067fa25aad9eb28746b34237bde104b0f55c85bae98318d583",
-      "width": 2048
+      "height": 768,
+      "sha256": "5fa6cf840f510f307d3088169e81ab77769b0da0147847519390d931bf27c8d5",
+      "width": 768
     },
     {
-      "bytes": 4832689,
+      "bytes": 694159,
       "camera_distance_applied": 37.98026657104492,
       "camera_distance_requested": 37.98026657104492,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "fe1c15fcc6f2dc3d6ec06e3b6f949b5dadd1bc8fbb20deef4545c82c780e5d7b",
-      "width": 2048
+      "height": 768,
+      "sha256": "e88cb9a33a1439d476b95e5ca47bca6dcef78dc86c1f0412420798f06d925522",
+      "width": 768
     }
   ]
 }
