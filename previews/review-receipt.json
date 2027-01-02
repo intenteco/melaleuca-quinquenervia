@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1456064,
-    "path": "\\\\?\\C:\\github\\eco-intent\\melaleuca-quinquenervia\\dist\\melaleuca-quinquenervia-pbr.10d",
+    "path": "melaleuca-quinquenervia/dist/melaleuca-quinquenervia-pbr.10d",
     "sha256": "1bde1b1528ddcd5a55607672271ef90e418aff06e9837dbb4f6a39384978d15b"
   },
   "textures": {
     "asset_key": "outputs/melaleuca-quinquenervia-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\melaleuca-quinquenervia\\dist\\melaleuca-quinquenervia.hmc",
+    "hmc_path": "melaleuca-quinquenervia/dist/melaleuca-quinquenervia.hmc",
     "hmc_sha256": "952ca02ade517a7d80040d0df1ca53c60594bdef761ed260b1dc3fb6e0236b0b",
     "requested": 0,
     "resident": 0
